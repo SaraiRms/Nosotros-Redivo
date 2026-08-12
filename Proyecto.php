@@ -52,7 +52,7 @@
     
     <div class="container">
         <div class="text-center mb-5">
-            <h2 class="tittle-equipo">Problematic</h2>
+            <h2 class="tittle-equipo">Market Issue</h2>
             <br>
             <h2>Zapateria Garcia y Hermanos</h2>
         </div>
@@ -134,7 +134,7 @@
                         </div>
 
                         <div class="carousel-item" data-bs-interval="6000">
-                            <img src="image/EntidadRelación_Zapatería.png" class="d-block mx-auto" width="1000" alt="User Role & Permissions Schema">
+                            <img src="image/EntidadRelación_Zapatería.drawio_Nuevo.png" class="d-block mx-auto" width="1000" alt="User Role & Permissions Schema">
                         </div>
 
                         <!-- <div class="carousel-item" data-bs-interval="6000">
